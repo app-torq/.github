@@ -4,5 +4,5 @@ contact_links:
     url: https://github.com/app-torq/torq/security/advisories/new
     about: Please report security issues privately, not as public issues.
   - name: Documentation
-    url: https://github.com/app-torq/torq/wiki
+    url: https://docs.torq-app.tech
     about: Installation, configuration, notifications and more.
