@@ -9,7 +9,7 @@
 
 Self-hosted · one small Docker container · your data stays on your server
 
-[Demo](https://demo.torq-app.tech) · [Repository](https://github.com/app-torq/torq) · [Wiki](https://github.com/app-torq/torq/wiki) · [Releases](https://github.com/app-torq/torq/releases)
+[Website](https://www.torq-app.tech) · [Demo](https://demo.torq-app.tech) · [Documentation](https://docs.torq-app.tech) · [Repository](https://github.com/app-torq/torq) · [Releases](https://github.com/app-torq/torq/releases)
 
 </div>
 
@@ -17,7 +17,9 @@ Self-hosted · one small Docker container · your data stays on your server
 
 | Repository | What it is |
 |---|---|
-| [**torq**](https://github.com/app-torq/torq) | The app: service logbook, self-repair projects, reminders, offline vehicle catalog and webhook notifications. Go + React, shipped as `ghcr.io/app-torq/torq`. |
+| [**torq**](https://github.com/app-torq/torq) | The app for cars, motorcycles and machines with hour meters: service logbook, self-repair projects, spec sheet, accessories, reminders by webhook or email, the service history as PDF, QR codes and public vehicle links, and a shared garage with roles, invitations, two-factor sign-in and passkeys. Go + React, shipped as `ghcr.io/app-torq/torq`. |
+| [**torq-wiki**](https://github.com/app-torq/torq-wiki) | The user and operator documentation and release blog at [docs.torq-app.tech](https://docs.torq-app.tech). |
+| [**torq-website**](https://github.com/app-torq/torq-website) | The website at [www.torq-app.tech](https://www.torq-app.tech). |
 
 ## Try it
 
